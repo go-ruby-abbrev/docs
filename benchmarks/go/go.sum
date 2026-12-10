@@ -4,3 +4,5 @@ github.com/go-ruby-abbrev/abbrev v0.0.0-20260717061206-761e82f6c6c3 h1:Kr5v05FTY
 github.com/go-ruby-abbrev/abbrev v0.0.0-20260717061206-761e82f6c6c3/go.mod h1:PgAtItdQBv87Wog0Q7rnbwhqsupDC0pDXDlZgSv6nvA=
 github.com/go-ruby-abbrev/abbrev v0.0.0-20260916090008-ac08b8471830 h1:QfzmoOcfNgEUMX4d3yxHS+/xnujKd3gCnpL/qYknOv8=
 github.com/go-ruby-abbrev/abbrev v0.0.0-20260916090008-ac08b8471830/go.mod h1:PgAtItdQBv87Wog0Q7rnbwhqsupDC0pDXDlZgSv6nvA=
+github.com/go-ruby-abbrev/abbrev v0.0.0-20261210190832-7599415a1faf h1:38NFmnqzkHP8oxm1O3lngkFEMs26fl74rFCkblM7zZ0=
+github.com/go-ruby-abbrev/abbrev v0.0.0-20261210190832-7599415a1faf/go.mod h1:RQv1zUNwzmhZl+w+lhq+g3H0IeSoSIEN/CmcNRERIfc=
